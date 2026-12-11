@@ -12,7 +12,6 @@ A mesma rede convolucional pequena é treinada 84 vezes. Em cada etapa muda-se *
 
 São **11,6 pontos** de ganho com exatamente a mesma arquitetura: só mudaram as decisões de treinamento.
 
-- 🎬 **Vídeo de apresentação:** _(link a preencher)_
 - 📊 **Todas as tabelas e gráficos:** [resultados/RESUMO.md](resultados/RESUMO.md)
 
 ---
