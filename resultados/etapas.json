@@ -1,0 +1,1251 @@
+[
+ {
+  "titulo": "Etapa 1: inicialização dos pesos",
+  "chave": "1_inicializacao",
+  "variantes": [
+   {
+    "rotulo": "He (Kaiming)",
+    "config": {
+     "inicializacao": "he",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "6723726316f6ede7",
+     "852ff6bc68fe53e1",
+     "ecb444597a1f60d1"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7658666666666667,
+     0.00511598801145323
+    ],
+    "acc_val_final": [
+     0.7548,
+     0.009429740187301005
+    ],
+    "acc_treino_final": [
+     0.9660345514615377,
+     0.0037242558022040064
+    ],
+    "segundos": 32.666666666666664
+   },
+   {
+    "rotulo": "Xavier (Glorot)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "0bc5358f75f4159c",
+     "3ec7112bd540c975",
+     "e31c39b95aa47b8b"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7721333333333333,
+     0.005522076903967694
+    ],
+    "acc_val_final": [
+     0.767,
+     0.0033045423283716803
+    ],
+    "acc_treino_final": [
+     0.9768889347712199,
+     0.0007192582712223711
+    ],
+    "segundos": 30.266666666666666
+   },
+   {
+    "rotulo": "Normal com σ = 0,01",
+    "config": {
+     "inicializacao": "normal_pequena",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "be1d78c207cbd246",
+     "06d385119275ce41",
+     "0a8d698cc6bcd1f8"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.103,
+     0.0
+    ],
+    "acc_val_final": [
+     0.0998,
+     0.0029461839725312467
+    ],
+    "acc_treino_final": [
+     0.09826834003130595,
+     0.0006591500937043871
+    ],
+    "segundos": 30.366666666666667
+   }
+  ],
+  "vencedora": "Xavier (Glorot)"
+ },
+ {
+  "titulo": "Etapa 2: learning rate (SGD com momentum 0,9)",
+  "chave": "2_learning_rate",
+  "variantes": [
+   {
+    "rotulo": "lr = 0.1",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.1,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "4c7849cae58ccb74",
+     "cd70c2bac5779d83",
+     "5b0954140cbc96d0"
+    ],
+    "divergiu": true,
+    "melhor_acc_val": [
+     0.40166666666666667,
+     0.2618364629560469
+    ],
+    "acc_val_final": [
+     0.3027333333333333,
+     0.1757682944484964
+    ],
+    "acc_treino_final": [
+     0.32079326311747236,
+     0.19122295141500975
+    ],
+    "segundos": 20.933333333333334
+   },
+   {
+    "rotulo": "lr = 0.03",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.03,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "363537f0055af35e",
+     "23546c7f10d28627",
+     "09c53e3b3bc30efd"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7676,
+     0.004995998398718692
+    ],
+    "acc_val_final": [
+     0.7369333333333333,
+     0.010707629678567199
+    ],
+    "acc_treino_final": [
+     0.924026608467102,
+     0.0050486817111609315
+    ],
+    "segundos": 31.766666666666666
+   },
+   {
+    "rotulo": "lr = 0.01",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "0bc5358f75f4159c",
+     "3ec7112bd540c975",
+     "e31c39b95aa47b8b"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7721333333333333,
+     0.005522076903967694
+    ],
+    "acc_val_final": [
+     0.767,
+     0.0033045423283716803
+    ],
+    "acc_treino_final": [
+     0.9768889347712199,
+     0.0007192582712223711
+    ],
+    "segundos": 30.266666666666666
+   },
+   {
+    "rotulo": "lr = 0.003",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.003,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "a861ddbf9f4c6c50",
+     "98cfde59a751b227",
+     "83c0470d08d91f4c"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7435333333333334,
+     0.002685764943797846
+    ],
+    "acc_val_final": [
+     0.7369333333333333,
+     0.005084617324178241
+    ],
+    "acc_treino_final": [
+     0.9593275189399719,
+     0.0028149322853936215
+    ],
+    "segundos": 31.7
+   },
+   {
+    "rotulo": "lr = 0.001",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.001,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "d46d4a952bf30a91",
+     "ec2167c747b5c064",
+     "f2dbf1a3f40ea417"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7037333333333333,
+     0.0010066445913694327
+    ],
+    "acc_val_final": [
+     0.7010666666666666,
+     0.0023437861108328985
+    ],
+    "acc_treino_final": [
+     0.7927053570747375,
+     0.0029542815548514196
+    ],
+    "segundos": 31.733333333333334
+   }
+  ],
+  "vencedora": "lr = 0.01"
+ },
+ {
+  "titulo": "Etapa 3: momentum (SGD)",
+  "chave": "3_momentum",
+  "variantes": [
+   {
+    "rotulo": "sem momentum (0)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "bedf36a4f9f648db",
+     "98b4df60ee4744c0",
+     "a4c1593a8db2f4ba"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.6920666666666666,
+     0.004300387579432063
+    ],
+    "acc_val_final": [
+     0.6920666666666666,
+     0.004300387579432063
+    ],
+    "acc_treino_final": [
+     0.7765610019365946,
+     0.0020508841583661845
+    ],
+    "segundos": 30.23333333333333
+   },
+   {
+    "rotulo": "momentum 0,5",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.5,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "417fda1363bc74d1",
+     "fa8c0c5e782deb34",
+     "3c68286efa9b6916"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7267333333333333,
+     0.003312602199681259
+    ],
+    "acc_val_final": [
+     0.7218666666666667,
+     0.0026633312473917556
+    ],
+    "acc_treino_final": [
+     0.9111244479815165,
+     0.00483885440049601
+    ],
+    "segundos": 30.03333333333333
+   },
+   {
+    "rotulo": "momentum 0,9",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "0bc5358f75f4159c",
+     "3ec7112bd540c975",
+     "e31c39b95aa47b8b"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7721333333333333,
+     0.005522076903967694
+    ],
+    "acc_val_final": [
+     0.767,
+     0.0033045423283716803
+    ],
+    "acc_treino_final": [
+     0.9768889347712199,
+     0.0007192582712223711
+    ],
+    "segundos": 30.266666666666666
+   },
+   {
+    "rotulo": "momentum 0,9 + Nesterov",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.9,
+     "nesterov": true,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "cb9c181dc77a3f32",
+     "c25bc24e7d55d2a6",
+     "e1b778d6f7f06a7e"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7756000000000001,
+     0.004161730409336952
+    ],
+    "acc_val_final": [
+     0.7696000000000001,
+     0.010184301645179245
+    ],
+    "acc_treino_final": [
+     0.9780982732772827,
+     0.0024844219619708638
+    ],
+    "segundos": 36.766666666666666
+   },
+   {
+    "rotulo": "momentum 0,99",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.99,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "b08d8f5c647a66f5",
+     "5d568d323c17d305",
+     "ba60a172d0e05e3a"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.5455333333333333,
+     0.009575663597544188
+    ],
+    "acc_val_final": [
+     0.40813333333333335,
+     0.020388558883190668
+    ],
+    "acc_treino_final": [
+     0.4105309247970581,
+     0.024949336093669682
+    ],
+    "segundos": 32.266666666666666
+   }
+  ],
+  "vencedora": "momentum 0,9 + Nesterov"
+ },
+ {
+  "titulo": "Etapa 4: algoritmo de otimização",
+  "chave": "4_otimizador",
+  "variantes": [
+   {
+    "rotulo": "SGD + momentum (lr = 0.01)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.9,
+     "nesterov": true,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "cb9c181dc77a3f32",
+     "c25bc24e7d55d2a6",
+     "e1b778d6f7f06a7e"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7756000000000001,
+     0.004161730409336952
+    ],
+    "acc_val_final": [
+     0.7696000000000001,
+     0.010184301645179245
+    ],
+    "acc_treino_final": [
+     0.9780982732772827,
+     0.0024844219619708638
+    ],
+    "segundos": 36.766666666666666
+   },
+   {
+    "rotulo": "RMSProp (lr = 0.001)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "rmsprop",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "faaf829c56d438ad",
+     "1c16d602b3b0e6a7",
+     "b235c125866e1b1e"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7744,
+     0.0031999999999999806
+    ],
+    "acc_val_final": [
+     0.7619333333333334,
+     0.010147577707676507
+    ],
+    "acc_treino_final": [
+     0.9768295884132385,
+     0.0003360946729806777
+    ],
+    "segundos": 29.466666666666665
+   },
+   {
+    "rotulo": "RMSProp (lr = 0.0003)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "rmsprop",
+     "lr": 0.0003,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "054a2389779e2d87",
+     "adfdec308584dad5",
+     "38d180df3b2f43e0"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7680666666666667,
+     0.0076428615932341674
+    ],
+    "acc_val_final": [
+     0.7588666666666667,
+     0.0062428625912584095
+    ],
+    "acc_treino_final": [
+     0.9805392424265543,
+     0.001045470636895841
+    ],
+    "segundos": 32.6
+   },
+   {
+    "rotulo": "RMSProp (lr = 0.0001)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "rmsprop",
+     "lr": 0.0001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "3c2167a6ce8bc2ee",
+     "3df2ada3b9405230",
+     "58287724df6237d3"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7418666666666667,
+     0.009504384952922176
+    ],
+    "acc_val_final": [
+     0.7348,
+     0.014372195378577316
+    ],
+    "acc_treino_final": [
+     0.8534173369407654,
+     0.003999632529777176
+    ],
+    "segundos": 32.8
+   },
+   {
+    "rotulo": "Adam (lr = 0.001)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "1be7e10f3b095d17",
+     "74da883c6c51654e",
+     "e3939757301edb4c"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7850666666666667,
+     0.0014468356276140795
+    ],
+    "acc_val_final": [
+     0.7672,
+     0.0024576411454889243
+    ],
+    "acc_treino_final": [
+     0.9771040876706442,
+     0.0007743564129860452
+    ],
+    "segundos": 33.43333333333334
+   },
+   {
+    "rotulo": "Adam (lr = 0.0003)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.0003,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "9431879e66b21b86",
+     "9d53a7646839aee1",
+     "4475a1cb303fa76c"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7668666666666667,
+     0.009537994198642272
+    ],
+    "acc_val_final": [
+     0.7596,
+     0.007073895673530918
+    ],
+    "acc_treino_final": [
+     0.982408881187439,
+     0.0019564762286150886
+    ],
+    "segundos": 31.866666666666667
+   },
+   {
+    "rotulo": "Adam (lr = 0.0001)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.0001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "cab298a09f70224e",
+     "f090a49589ebc65e",
+     "6bbd38e65e9087bb"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7370666666666666,
+     0.004570922591045833
+    ],
+    "acc_val_final": [
+     0.7280666666666666,
+     0.0037004504230340927
+    ],
+    "acc_treino_final": [
+     0.855108916759491,
+     0.002344002251788482
+    ],
+    "segundos": 32.699999999999996
+   }
+  ],
+  "vencedora": "Adam (lr = 0.001)"
+ },
+ {
+  "titulo": "Etapa 5: escalonamento do learning rate",
+  "chave": "5_escalonador",
+  "variantes": [
+   {
+    "rotulo": "constante",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "1be7e10f3b095d17",
+     "74da883c6c51654e",
+     "e3939757301edb4c"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7850666666666667,
+     0.0014468356276140795
+    ],
+    "acc_val_final": [
+     0.7672,
+     0.0024576411454889243
+    ],
+    "acc_treino_final": [
+     0.9771040876706442,
+     0.0007743564129860452
+    ],
+    "segundos": 33.43333333333334
+   },
+   {
+    "rotulo": "degrau (÷10 em 50% e 75%)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "degrau",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "f4ea94c5ff7a9aed",
+     "2a8d905c2ad1d7d3",
+     "280e9d244f26777c"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.805,
+     0.005567764362830027
+    ],
+    "acc_val_final": [
+     0.8049333333333334,
+     0.005675679107678123
+    ],
+    "acc_treino_final": [
+     1.0,
+     0.0
+    ],
+    "segundos": 32.46666666666667
+   },
+   {
+    "rotulo": "cosseno",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "cosseno",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "66013bb13b958bde",
+     "c7dda0b56cf25a10",
+     "64443e6f1c887a69"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.8027333333333333,
+     0.003008875759039141
+    ],
+    "acc_val_final": [
+     0.8023333333333333,
+     0.0030353473167552608
+    ],
+    "acc_treino_final": [
+     1.0,
+     0.0
+    ],
+    "segundos": 37.1
+   },
+   {
+    "rotulo": "aquecimento + cosseno",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "aquecimento_cosseno",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "4db8bcbf544ce388",
+     "1218e78bd13ddb51",
+     "3c0ca53264776293"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.8037333333333333,
+     0.00280237994093113
+    ],
+    "acc_val_final": [
+     0.8026666666666666,
+     0.0028378395538390614
+    ],
+    "acc_treino_final": [
+     1.0,
+     0.0
+    ],
+    "segundos": 32.56666666666667
+   }
+  ],
+  "vencedora": "degrau (÷10 em 50% e 75%)"
+ },
+ {
+  "titulo": "Etapa 6: regularização",
+  "chave": "6_regularizacao",
+  "variantes": [
+   {
+    "rotulo": "nenhuma",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "degrau",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "f4ea94c5ff7a9aed",
+     "2a8d905c2ad1d7d3",
+     "280e9d244f26777c"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.805,
+     0.005567764362830027
+    ],
+    "acc_val_final": [
+     0.8049333333333334,
+     0.005675679107678123
+    ],
+    "acc_treino_final": [
+     1.0,
+     0.0
+    ],
+    "segundos": 32.46666666666667
+   },
+   {
+    "rotulo": "L2 (weight decay 0.05)",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "degrau",
+     "weight_decay": 0.05,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "5e9fd4c129fc865a",
+     "a2d13520d4f587f5",
+     "fd2553f503ad6cfe"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.8110666666666667,
+     0.0015275252316519481
+    ],
+    "acc_val_final": [
+     0.8104,
+     0.0015620499351813508
+    ],
+    "acc_treino_final": [
+     1.0,
+     0.0
+    ],
+    "segundos": 31.833333333333332
+   },
+   {
+    "rotulo": "dropout 0,3",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "degrau",
+     "weight_decay": 0.0,
+     "dropout": 0.3,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "cbc32681c60e4076",
+     "b072547b0327c39a",
+     "01d350374d861d84"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.8358,
+     0.006161168720299744
+    ],
+    "acc_val_final": [
+     0.8355333333333334,
+     0.006530951946947201
+    ],
+    "acc_treino_final": [
+     0.9220159451166788,
+     0.0034167190620523107
+    ],
+    "segundos": 35.3
+   },
+   {
+    "rotulo": "aumento de dados",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "degrau",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": true,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "638b5b25eaf405fa",
+     "37c08335880ef387",
+     "df00771f7f30a16f"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.8583333333333334,
+     0.002809507667427367
+    ],
+    "acc_val_final": [
+     0.8582666666666667,
+     0.00280237994093113
+    ],
+    "acc_treino_final": [
+     0.8773815830548605,
+     0.0038285407386615044
+    ],
+    "segundos": 43.3
+   },
+   {
+    "rotulo": "L2 + dropout",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "degrau",
+     "weight_decay": 0.05,
+     "dropout": 0.3,
+     "aumento_dados": false,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "323d111d31aca1c4",
+     "bae93df11451a533",
+     "1be060b8809215c9"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.8349333333333333,
+     0.0013316656236959015
+    ],
+    "acc_val_final": [
+     0.8341333333333333,
+     0.0005773502691896262
+    ],
+    "acc_treino_final": [
+     0.9210811257362366,
+     0.0033610254120118844
+    ],
+    "segundos": 34.1
+   },
+   {
+    "rotulo": "L2 + dropout + aumento de dados",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "degrau",
+     "weight_decay": 0.05,
+     "dropout": 0.3,
+     "aumento_dados": true,
+     "epocas": 20,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "0343fa045142b2bf",
+     "569e8e203d75e622",
+     "5bddcaf30e3f7253"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.8458666666666667,
+     0.0026558112382723065
+    ],
+    "acc_val_final": [
+     0.845,
+     0.003487119154832575
+    ],
+    "acc_treino_final": [
+     0.829371432463328,
+     0.006187780482182267
+    ],
+    "segundos": 44.13333333333333
+   }
+  ],
+  "vencedora": "aumento de dados"
+ },
+ {
+  "titulo": "Etapa 7: comparação final (40 épocas, com teste)",
+  "chave": "7_final",
+  "variantes": [
+   {
+    "rotulo": "linha de base",
+    "config": {
+     "inicializacao": "he",
+     "otimizador": "sgd",
+     "lr": 0.01,
+     "momentum": 0.9,
+     "nesterov": false,
+     "escalonador": "constante",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": false,
+     "epocas": 40,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "9af6d010aa9aa7e7",
+     "fe6580037fcf91f5",
+     "cd873b4eccf92be4"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.7674,
+     0.0031048349392519955
+    ],
+    "acc_val_final": [
+     0.7555333333333334,
+     0.010900152904126312
+    ],
+    "acc_treino_final": [
+     0.9838630755742391,
+     0.0024419817223080625
+    ],
+    "segundos": 58.36666666666667,
+    "acc_teste": [
+     0.7577,
+     0.004419275958796896
+    ]
+   },
+   {
+    "rotulo": "melhor combinação da busca",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "degrau",
+     "weight_decay": 0.0,
+     "dropout": 0.0,
+     "aumento_dados": true,
+     "epocas": 40,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "9fe0e2224a9416dc",
+     "8cd164904853a258",
+     "0d8870762136f1c8"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.8777333333333334,
+     0.004460194315647428
+    ],
+    "acc_val_final": [
+     0.8755333333333334,
+     0.0037004504230340927
+    ],
+    "acc_treino_final": [
+     0.9294945995012919,
+     0.002902802148426014
+    ],
+    "segundos": 83.93333333333334,
+    "acc_teste": [
+     0.8720333333333333,
+     0.0025423086620891115
+    ]
+   },
+   {
+    "rotulo": "melhor + todas as regularizações",
+    "config": {
+     "inicializacao": "xavier",
+     "otimizador": "adam",
+     "lr": 0.001,
+     "momentum": 0.0,
+     "nesterov": false,
+     "escalonador": "degrau",
+     "weight_decay": 0.05,
+     "dropout": 0.3,
+     "aumento_dados": true,
+     "epocas": 40,
+     "tamanho_lote": 128,
+     "semente": 0
+    },
+    "ids": [
+     "5f717315e88e766f",
+     "5cc8f9d820d512aa",
+     "e490b7801ee986e7"
+    ],
+    "divergiu": false,
+    "melhor_acc_val": [
+     0.8822,
+     0.0019287301521985684
+    ],
+    "acc_val_final": [
+     0.8817333333333333,
+     0.0015275252316519481
+    ],
+    "acc_treino_final": [
+     0.8802751104036967,
+     0.004029909278307512
+    ],
+    "segundos": 91.73333333333333,
+    "acc_teste": [
+     0.8733333333333333,
+     0.002074447717666882
+    ]
+   }
+  ],
+  "vencedora": "melhor + todas as regularizações"
+ }
+]

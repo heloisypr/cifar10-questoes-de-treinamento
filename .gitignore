@@ -1,0 +1,6 @@
+# ambiente e downloads (recriados pelos scripts)
+.venv/
+/dados/
+__pycache__/
+resultados_rapido/
+resultados_log.txt
